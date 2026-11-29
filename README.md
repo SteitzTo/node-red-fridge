@@ -10,21 +10,25 @@ It would be nice if Alexa reminds you that the door is not correctly closed.
 
 # Dependencies:
 
-Mosquitto as a MQTT Broker
+[node-red-contrib-dirigera-plus](https://flows.nodered.org/node/node-red-contrib-dirigera-plus)
 
-node-red-contrib-alexa-remote2-applestrudel
+[node-red-contrib-alexa-remote2-applestrudel](https://flows.nodered.org/node/node-red-contrib-alexa-remote2-applestrudel)
 
 # Hardware
 
-[Shelly Door/Windows2 Sensor](https://www.kab24.de/strom-licht/shelly-doorwindow-2-sensor-drahtloser-intelligenter-tuer-fenstersensor-lux-messung.html)
+a IKEA DIGIGERA Hub
 
-![fridge](https://github.com/user-attachments/assets/cf6a8556-757c-49e2-a26d-7235f27f4d19)
+a IKEA MYGGBETT Door Sensor
+
+<img width="1276" height="348" alt="Zwischenablage_11-29-2026_04" src="https://github.com/user-attachments/assets/e8f8a82b-d97e-41a5-8609-de95e83e8343" />
+
 
 
 After the Door from the Fridge is open, the trigger is switch and waiting 2 minutes befor my Parents Alexa say: 
 "Hello, the Fridge Door ist open.
+After 15 Sec, if the door is not closed meanwhile, Alexa speak again. It continues till the door is closed.
 
-I implementet also a batterie indicator, when the batterielevel goes unter 10% to remind me to change the batteries.
+
 
 I hope anybody help this.
 Greetings Torsten
